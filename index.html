@@ -15,13 +15,14 @@
         <h2>Portfolio</h2>
     </div>
 
+    <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+
     <div class="sidenavbar">
       <ul>
-        <li><a href="#">Home</a></li>
-        <li><a href="#">About</a></li>
-        <li><a href="#">Contacts</a></li>
+        <li><a href="index.html" id="active-btn">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contacts</a></li>
       </ul>
-         <i class="fa-solid fa-bars menu-bar"></i>
     </div>
 
     <div class="image-sec">
@@ -35,7 +36,13 @@
         <li>"The more you seek to learn, the more knowledge you <br> know about everything."</li>
       </ul>
     </div>
-     
+
+      <script>
+      function toggleMenu() {
+        document.querySelector('.sidenavbar').classList.toggle('show');
+      }
+    </script>
+    
   </div>
 </body>
 </html>

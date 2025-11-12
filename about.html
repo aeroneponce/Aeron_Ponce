@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="about.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+  integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+  crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+  <div class="grid-container">
+
+    <div class="navbar">
+        <h2>Portfolio</h2>
+    </div>
+
+    <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+
+    <div class="sidenavbar">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html" id="active-btn">About</a></li>
+        <li><a href="contact.html">Contacts</a></li>
+      </ul>
+    </div>
+
+    <div class="image-sec">
+      <img src="Prof.jpg" alt="">
+    </div>
+
+    <div class="text-sec">
+      <ul>
+        <h1>Skills</h1>
+        <li>Basic Trial & Error Troubleshooting</li>
+        <li></li>
+        <br>
+        <h1>Projects</h1>
+        <li>Company Workforce Management System</li>
+        <li>3D Anteater PTW/SDP</li>
+        <br>
+        <h1>Tech Stack</h1>
+        <img src="c++.png" alt="">
+        <img src="Jscript.png" alt="">
+        <img src="php.png" alt="">
+      </ul>
+    </div>
+
+    <script>
+      function toggleMenu() {
+        document.querySelector('.sidenavbar').classList.toggle('show');
+      }
+    </script>
+    
+  </div>
+</body>
+</html>

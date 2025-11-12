@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="contact.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+  integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+  crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+  <div class="grid-container">
+
+    <div class="navbar">
+        <h2>Portfolio</h2>
+    </div>
+
+    <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+
+    <div class="sidenavbar">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html" id="active-btn">Contacts</a></li>
+      </ul>
+    </div>
+
+    <div class="image-sec">
+      <img src="Prof.jpg" alt="">
+    </div>
+
+    <div class="text-sec">
+      <ul>
+        <h1>For more inquiries:</h1><br> 
+        <li><i class ="fa-brands fa-github"><a href="https://github.com/aeroneponce"></i>: Aeron-</a></li>
+        <li>☏: 9110-492-500</a></li>
+        <li>✆: +63 9555707693</li>
+        <li><i class ="fa-brands fa-facebook"></i><a href="https://www.facebook.com/fernold.ponce">: Aerone Cañete Ponce</a></li>
+        <li>✉︎: aeronepunk23@gmail.com</a></li>
+      </ul>
+    </div>
+
+    <script>
+      function toggleMenu() {
+        document.querySelector('.sidenavbar').classList.toggle('show');
+      }
+    </script>
+    
+  </div>
+</body>
+</html>
+
