@@ -99,8 +99,16 @@ body {
     font-size: 4.6vh;
   }
 
-  .menu-bar {
-    display: none !important;
+  .menu-toggle {
+    display: none;
+  }
+
+  .menu-toggle {
+    display: none;
+    position: fixed;
+    background-image: url("Picture.jpg"); 
+    color: white;
+    border: none;
 }
 
 
@@ -131,7 +139,7 @@ body {
                   text-align: center;
                 }
 
-                  .menu-bar {
+                  .menu-toggle {
                   display: none !important;
                 }
             
@@ -194,7 +202,7 @@ body {
                   text-align: center;
                 }
 
-                  .menu-bar {
+                  .menu-toggle {
                   display: none !important;
                 }
             
@@ -255,7 +263,7 @@ body {
                   text-align: center;
                 }
 
-                  .menu-bar {
+                  .menu-toggle {
                   display: none !important;
                 }
             
@@ -320,7 +328,7 @@ body {
                   text-align: center;
                 }
 
-                  .menu-bar {
+                  .menu-toggle {
                   display: none !important;
                 }
             
@@ -388,7 +396,7 @@ body {
                   text-align: center;
                 }
 
-                  .menu-bar {
+                  .menu-toggle {
                   display: none !important;
                 }
             
@@ -451,7 +459,7 @@ body {
 ;
                 }
 
-                  .menu-bar {
+                  .menu-toggle {
                   display: none !important;
                 }
             
@@ -510,9 +518,11 @@ body {
                     display: none;
                 }
 
-                .menu-bar {
-                    float: left;
+                .menu-toggle {
                     display: block !important;
+                    top: 3.7vh;
+                    left: 7vh;
+                    font-size: 2.5vh;
                 }
             
             .image-sec {
@@ -569,9 +579,11 @@ body {
                     display: none;
                 }
 
-                .menu-bar {
-                    float: left;
+                .menu-toggle {
                     display: block !important;
+                    top: 3.7vh;
+                    left: 5vh;
+                    font-size: 2vh;
                 }
             
             .image-sec {
@@ -628,7 +640,7 @@ body {
                     display: none;
                 }
 
-                .menu-bar {
+                .menu-toggle {
                     float: left;
                     display: block !important;
                 }
